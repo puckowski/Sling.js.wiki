@@ -1,0 +1,3 @@
+Welcome to the Sling.js wiki!
+
+[Go to the Sling.js README](https://github.com/puckowski/Sling.js/blob/master/README.md)
