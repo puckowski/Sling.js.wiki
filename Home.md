@@ -4,3 +4,4 @@ Welcome to the Sling.js wiki!
 
 * [Hyperscript](https://github.com/puckowski/Sling.js/wiki/Hyperscript)
 * [MVVM Architectural Pattern](https://github.com/puckowski/Sling.js/wiki/MVVM-Architectural-Pattern)
+* [Components](https://github.com/puckowski/Sling.js/wiki/Components)
