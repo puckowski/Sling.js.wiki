@@ -8,3 +8,4 @@ Welcome to the Sling.js wiki!
 * [Install Sling](https://github.com/puckowski/Sling.js/wiki/Install-Sling)
 * [Use Without Build Step](https://github.com/puckowski/Sling.js/wiki/Use-Without-Build-Step)
 * [Goals](https://github.com/puckowski/Sling.js/wiki/Goals)
+* [About Sling](https://github.com/puckowski/Sling.js/wiki/About-Sling)
