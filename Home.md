@@ -11,3 +11,4 @@ Welcome to the Sling.js wiki!
 * [About Sling](https://github.com/puckowski/Sling.js/wiki/About-Sling)
 * [Change Detection](https://github.com/puckowski/Sling.js/wiki/Change-Detection)
 * [Lifecycle Hooks](https://github.com/puckowski/Sling.js/wiki/Lifecycle-Hooks)
+* [Directives](https://github.com/puckowski/Sling.js/wiki/Directives)
