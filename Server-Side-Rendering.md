@@ -1,6 +1,6 @@
 Sling.js is capable of Server Side Rendering.
 
-The ```renderToString``` function is used to generate HTML from components. Then, the front-end application can use the same component definition in conjunction with the ```hydrate``` function to hydrate the HTML received from the server. By using the ```hydrate``` function, Sling.js will update the component according to subsequent changes to state.
+The ```renderToString``` function is used to generate HTML from components. Then, the front-end application can use the same component definition in conjunction with the ```hydrate``` function to hydrate the HTML received from the server. By using the ```hydrate``` function, Sling.js will update the component according to subsequent changes to state. The ```slTrustChildren``` structural directive is of particular use for Sling.js SSR. See [Directives](https://github.com/puckowski/Sling.js/wiki/Directives).
 
 The following is a basic example of rendering a component to HTML using Node.js:
 
