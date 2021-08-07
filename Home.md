@@ -13,3 +13,4 @@ Welcome to the Sling.js wiki!
 * [Lifecycle Hooks](https://github.com/puckowski/Sling.js/wiki/Lifecycle-Hooks)
 * [Directives](https://github.com/puckowski/Sling.js/wiki/Directives)
 * [Server Side Rendering (SSR)](https://github.com/puckowski/Sling.js/wiki/Server-Side-Rendering)
+* [Incremental DOM](https://github.com/puckowski/Sling.js/wiki/Incremental-DOM)
