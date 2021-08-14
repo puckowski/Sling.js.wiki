@@ -8,8 +8,6 @@ children: [
 
 For an Angular ```*ngFor``` or Vue ```v-for``` equivalent, use the following as an example:
 
-Example:
-
 ```javascript
 children: [
     ...Array.from(this.mineMap, (row) =>
