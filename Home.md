@@ -14,3 +14,4 @@ Welcome to the Sling.js wiki!
 * [Directives](https://github.com/puckowski/Sling.js/wiki/Directives)
 * [Server Side Rendering (SSR)](https://github.com/puckowski/Sling.js/wiki/Server-Side-Rendering)
 * [Incremental DOM](https://github.com/puckowski/Sling.js/wiki/Incremental-DOM)
+* [Common Template Use Cases](https://github.com/puckowski/Sling.js/wiki/Common-Template-Use-Cases)
