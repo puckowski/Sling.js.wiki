@@ -15,3 +15,4 @@ Welcome to the Sling.js wiki!
 * [Server Side Rendering (SSR)](https://github.com/puckowski/Sling.js/wiki/Server-Side-Rendering)
 * [Incremental DOM](https://github.com/puckowski/Sling.js/wiki/Incremental-DOM)
 * [Common Template Use Cases](https://github.com/puckowski/Sling.js/wiki/Common-Template-Use-Cases)
+* [Consuming Classes in a Template](https://github.com/puckowski/Sling.js/wiki/Consuming-Classes-in-a-Template)
