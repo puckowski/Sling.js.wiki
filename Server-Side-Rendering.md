@@ -41,3 +41,9 @@ export default server;
 For a complete example of sending components as HTML, see the project at [Sling.js SSR Example](https://github.com/puckowski/slingjs-ssr-example)
 
 For a complete example on one way to consume Sling.s SSR content, see the project at [Sling.js SSR Client Example](https://github.com/puckowski/slingjs-ssr-client-example)
+
+When classes are consumed in a template, the following cycle hooks will be called when appropriate:
+* slOnInit
+* slOnDestroy
+
+The **slAfterInit** lifecycle hook will not be called by render to string functions because a node is never created.
