@@ -1,6 +1,6 @@
 Instead of specifying the hyperscript for a view, like as follows:
 
-```
+```javascript
 view() {
   return markup('h1', {
       attrs: {
@@ -12,7 +12,7 @@ view() {
 
 and instead of calling the view() method of a class to return hyperscript, like as follows:
 
-```
+```javascript
 view() {
   return markup('tbody', {
       attrs: {
@@ -27,7 +27,7 @@ view() {
 
 you can consume a class in a template in the following manner:
 
-```
+```javascript
 export class TestControllerComponent1 {
   constructor() {
 
