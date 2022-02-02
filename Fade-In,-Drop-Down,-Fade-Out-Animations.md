@@ -1,5 +1,7 @@
 Below is an example of fade in, drop down, and fade out animations using Sling attribute directions and CSS animations.
 
+See also on CodePen: https://codepen.io/puckowski/pen/RwjaxLe
+
 ```javascript
 <html>
 
