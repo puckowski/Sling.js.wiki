@@ -18,3 +18,4 @@ Welcome to the Sling.js wiki!
 * [Consuming Classes in a Template](https://github.com/puckowski/Sling.js/wiki/Consuming-Classes-in-a-Template)
 * [Animating Elements](https://github.com/puckowski/Sling.js/wiki/Animating-Elements)
 * [Fade In, Drop Down, and Fade Out Animations](https://github.com/puckowski/Sling.js/wiki/Fade-In,-Drop-Down,-Fade-Out-Animations)
+* [Scoped Component CSS](https://github.com/puckowski/Sling.js/wiki/Scoped-Component-CSS)
