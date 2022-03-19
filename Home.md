@@ -19,3 +19,4 @@ Welcome to the Sling.js wiki!
 * [Animating Elements](https://github.com/puckowski/Sling.js/wiki/Animating-Elements)
 * [Fade In, Drop Down, and Fade Out Animations](https://github.com/puckowski/Sling.js/wiki/Fade-In,-Drop-Down,-Fade-Out-Animations)
 * [Scoped Component CSS](https://github.com/puckowski/Sling.js/wiki/Scoped-Component-CSS)
+* [Routing Strategies](https://github.com/puckowski/Sling.js/wiki/Routing-Strategies)
