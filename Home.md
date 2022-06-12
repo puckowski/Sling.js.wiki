@@ -21,3 +21,4 @@ Welcome to the Sling.js wiki!
 * [Scoped Component CSS](https://github.com/puckowski/Sling.js/wiki/Scoped-Component-CSS)
 * [Routing Strategies](https://github.com/puckowski/Sling.js/wiki/Routing-Strategies)
 * [Router Animations](https://github.com/puckowski/Sling.js/wiki/Router-Animations)
+* [CSS Support in slStyle](https://github.com/puckowski/Sling.js/wiki/CSS-Support-in-slStyle/_edit)
