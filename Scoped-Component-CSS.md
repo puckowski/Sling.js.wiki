@@ -41,7 +41,7 @@ class ExampleScopedStyleComponent {
                 }),
                 markup('nav', {
                     children: [
-                        textNode('Unstyled nav')
+                        textNode('Styled nav')
                     ]
                 }),
                 markup('kbd', {
