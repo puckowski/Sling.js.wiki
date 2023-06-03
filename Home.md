@@ -24,3 +24,4 @@ Welcome to the Sling.js wiki!
 * [CSS Support in slStyle](https://github.com/puckowski/Sling.js/wiki/CSS-Support-in-slStyle/)
 * [Partial Hydration](https://github.com/puckowski/Sling.js/wiki/Partial-Hydration)
 * [Islands Architecture](https://github.com/puckowski/Sling.js/wiki/Islands-Architecture)
+* [Quick Examples](https://github.com/puckowski/Sling.js/wiki/Quick-Examples)
