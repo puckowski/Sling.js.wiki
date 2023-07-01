@@ -25,3 +25,5 @@ Welcome to the Sling.js wiki!
 * [Partial Hydration](https://github.com/puckowski/Sling.js/wiki/Partial-Hydration)
 * [Islands Architecture](https://github.com/puckowski/Sling.js/wiki/Islands-Architecture)
 * [Quick Examples](https://github.com/puckowski/Sling.js/wiki/Quick-Examples)
+* [Slim Build](https://github.com/puckowski/Sling.js/wiki/Slim-Build)
+
